@@ -654,7 +654,7 @@ jobs:
           path: site
       - name: Attach evidence + eMASS package to the Release (on release published)
         if: github.event_name == 'release'
-        uses: softprops/action-gh-release@v2
+        uses: softprops/action-gh-release@v3
         with:
           files: |
             ${{ env.EVIDENCE_DIR }}/emass-package/**
